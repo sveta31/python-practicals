@@ -1,0 +1,12 @@
+﻿,Тип,Пропуски
+temp_mean,float64,0
+temp_min,float64,0
+temp_max,float64,0
+gdd,float64,0
+rain_total,float64,0
+rain_veg,float64,0
+price_world,float64,0
+price_local,float64,0
+temp_mean_copy,float64,0
+gdd_copy,float64,0
+yield_index,float64,0

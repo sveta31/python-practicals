@@ -1,0 +1,9 @@
+{
+  "method": "Ridge",
+  "parameters": {
+    "regression__alpha": 26.366508987303554
+  },
+  "cv_rmse": 9.136886990048852,
+  "runner_up": "ElasticNet",
+  "gap": 0.004395976389742984
+}
