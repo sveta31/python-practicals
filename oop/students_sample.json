@@ -1,0 +1,54 @@
+[
+  {
+    "id": 1,
+    "surname": "Иванова",
+    "name": "Анна",
+    "patronymic": "Сергеевна",
+    "birth_date": "2004-05-06",
+    "address": "Учебный адрес 1",
+    "phone": "000-01",
+    "faculty": "ИТ",
+    "course": 3,
+    "group": "ИТ-31",
+    "gpa": 4.9
+  },
+  {
+    "id": 2,
+    "surname": "Орлов",
+    "name": "Павел",
+    "patronymic": "Игоревич",
+    "birth_date": "2006-08-11",
+    "address": "Учебный адрес 2",
+    "phone": "000-02",
+    "faculty": "ИТ",
+    "course": 1,
+    "group": "ИТ-11",
+    "gpa": 4.2
+  },
+  {
+    "id": 3,
+    "surname": "Белова",
+    "name": "Мария",
+    "patronymic": "Олеговна",
+    "birth_date": "2005-03-24",
+    "address": "Учебный адрес 3",
+    "phone": "000-03",
+    "faculty": "Агрономия",
+    "course": 2,
+    "group": "А-21",
+    "gpa": 3.8
+  },
+  {
+    "id": 4,
+    "surname": "Соколов",
+    "name": "Иван",
+    "patronymic": "Андреевич",
+    "birth_date": "2004-12-04",
+    "address": "Учебный адрес 4",
+    "phone": "000-04",
+    "faculty": "ИТ",
+    "course": 3,
+    "group": "ИТ-31",
+    "gpa": 4.6
+  }
+]
